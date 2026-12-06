@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Deen Ki Roshni — a place for Quran, duas, hadith and Islamic learning in Urdu and English.">
+<title>Deen Ki Roshni | دین کی روشنی</title>
+<style>
+:root{--green:#073f32;--deep:#052d25;--gold:#d8b45a;--cream:#fffaf0;--ink:#18352d;--muted:#64756d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,"Noto Nastaliq Urdu",serif;background:var(--cream);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(135deg,var(--deep),#0b5944);color:white;padding:18px 6%;border-bottom:3px solid var(--gold)}
+nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:1.35rem;font-weight:bold;color:#ffe4a0}.brand small{display:block;font-size:.85rem;font-weight:normal;color:#f7e9c4}
+.links{display:flex;gap:16px;flex-wrap:wrap}.links a{color:white;text-decoration:none;font-size:.95rem}.links a:hover{color:#ffe4a0}
+button{border:1px solid var(--gold);background:var(--gold);color:#1d2e25;padding:9px 14px;border-radius:22px;font-weight:bold;cursor:pointer}
+.hero{background:radial-gradient(circle at top,#17664e,var(--green) 65%);color:white;text-align:center;padding:76px 20px 68px;border-bottom:5px solid var(--gold)}
+.hero .crescent{font-size:2.2rem;color:#f4d887}.hero h1{font-size:clamp(2rem,6vw,3.6rem);margin:10px 0;color:#ffe5a2}.hero p{max-width:650px;margin:10px auto 22px;font-size:1.1rem}
+.hero .arabic{font-size:2rem;color:#fff4d5;direction:rtl;margin:18px 0}
+main{max-width:1100px;margin:auto;padding:38px 20px}.intro{text-align:center;margin:0 auto 34px;max-width:760px}
+h2{color:var(--green);font-size:1.8rem;margin:0 0 8px}.sub{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border:1px solid #e9dfc7;border-radius:16px;padding:22px;box-shadow:0 5px 18px #18352d0d}
+.card .icon{font-size:1.8rem}.card h3{color:var(--green);margin:8px 0}.card p{margin:6px 0;color:#52665d}
+.feature{background:#f3ecd9;border-left:4px solid var(--gold);padding:22px;border-radius:12px;margin:28px 0}
+.arabic{font-size:1.8rem;line-height:1.9;color:var(--green);direction:rtl;text-align:center}
+.dua{text-align:center}.dua .meaning{font-weight:bold;margin:12px 0 4px}.dua .translation{color:var(--muted)}
+.resources a{color:#0b654b;font-weight:bold}
+footer{background:var(--deep);color:#f6edda;text-align:center;padding:26px 18px;border-top:3px solid var(--gold)}
+footer p{margin:5px}.small{font-size:.9rem;color:#d8dfd8}
+[dir="rtl"] .links{direction:rtl}[dir="rtl"] .feature{border-left:0;border-right:4px solid var(--gold)}
+@media(max-width:600px){nav{justify-content:center}.links{justify-content:center}.hero{padding-top:52px}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="brand">☪ Deen Ki Roshni <small>دین کی روشنی</small></div>
+    <div class="links">
+      <a href="#home" data-en="Home" data-ur="صفحۂ اول">Home</a>
+      <a href="#learn" data-en="Learn" data-ur="سیکھیں">Learn</a>
+      <a href="#dua" data-en="Daily Dua" data-ur="روزانہ دعا">Daily Dua</a>
+      <a href="#resources" data-en="Resources" data-ur="مفید روابط">Resources</a>
+    </div>
+    <button id="langBtn" type="button" aria-label="Switch language">اردو</button>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="crescent">☾ ✦</div>
+  <h1 data-en="Welcome to Deen Ki Roshni" data-ur="دین کی روشنی میں خوش آمدید">Welcome to Deen Ki Roshni</h1>
+  <p data-en="A little light of knowledge for every day. Explore the Quran, learn duas and discover authentic Islamic teachings." data-ur="ہر دن کے لیے علم کی ایک چھوٹی سی روشنی۔ قرآن سمجھیں، دعائیں سیکھیں اور مستند اسلامی تعلیمات پڑھیں۔">A little light of knowledge for every day. Explore the Quran, learn duas and discover authentic Islamic teachings.</p>
+  <div class="arabic">رَبِّ زِدْنِي عِلْمًا</div>
+  <p data-en="My Lord, increase me in knowledge. (Quran 20:114)" data-ur="اے میرے رب! میرے علم میں اضافہ فرما۔ (سورۃ طٰہٰ 20:114)">My Lord, increase me in knowledge. (Quran 20:114)</p>
+  <a href="#learn"><button type="button" data-en="Start learning" data-ur="سیکھنا شروع کریں">Start learning</button></a>
+</section>
+
+<main>
+  <section class="intro" id="learn">
+    <h2 data-en="Explore and learn" data-ur="جانیں اور سیکھیں">Explore and learn</h2>
+    <p class="sub" data-en="Build your knowledge with care, kindness and reliable sources." data-ur="احتیاط، نرمی اور معتبر ذرائع کے ساتھ اپنا علم بڑھائیں۔">Build your knowledge with care, kindness and reliable sources.</p>
+  </section>
+  <section class="grid">
+    <article class="card"><div class="icon">📖</div><h3 data-en="The Holy Quran" data-ur="قرآنِ مجید">The Holy Quran</h3><p data-en="Read the Quran and explore translations and recitations." data-ur="قرآنِ مجید پڑھیں اور تراجم و تلاوت سنیں۔">Read the Quran and explore translations and recitations.</p></article>
+    <article class="card"><div class="icon">🌙</div><h3 data-en="Daily Duas" data-ur="روزانہ کی دعائیں">Daily Duas</h3><p data-en="Learn short duas and remember Allah throughout your day." data-ur="مختصر دعائیں سیکھیں اور دن بھر اللہ کو یاد رکھیں۔">Learn short duas and remember Allah throughout your day.</p></article>
+    <article class="card"><div class="icon">📚</div><h3 data-en="Hadith" data-ur="احادیث">Hadith</h3><p data-en="Read about the sayings and teachings of Prophet Muhammad ﷺ." data-ur="نبی کریم ﷺ کے ارشادات اور تعلیمات کے بارے میں پڑھیں۔">Read about the sayings and teachings of Prophet Muhammad ﷺ.</p></article>
+    <article class="card"><div class="icon">🕌</div><h3 data-en="Islamic History" data-ur="اسلامی تاریخ">Islamic History</h3><p data-en="Discover the lives of the Prophets and the companions." data-ur="انبیائے کرام اور صحابہ کرام کی زندگیوں کے بارے میں جانیں۔">Discover the lives of the Prophets and the companions.</p></article>
+    <article class="card"><div class="icon">🤲</div><h3 data-en="Good Character" data-ur="اچھے اخلاق">Good Character</h3><p data-en="Explore lessons about honesty, patience, mercy and helping others." data-ur="سچائی، صبر، رحم دلی اور دوسروں کی مدد کے بارے میں سیکھیں۔">Explore lessons about honesty, patience, mercy and helping others.</p></article>
+    <article class="card"><div class="icon">✨</div><h3 data-en="99 Names of Allah" data-ur="اللہ تعالیٰ کے 99 نام">99 Names of Allah</h3><p data-en="Learn the beautiful names of Allah and their meanings." data-ur="اللہ تعالیٰ کے خوبصورت نام اور ان کے معنی سیکھیں۔">Learn the beautiful names of Allah and their meanings.</p></article>
+  </section>
+
+  <section class="feature dua" id="dua">
+    <h2 data-en="Dua of the day" data-ur="آج کی دعا">Dua of the day</h2>
+    <div class="arabic">رَبِّ زِدْنِي عِلْمًا</div>
+    <p class="meaning" data-en="Rabbi zidni ilma" data-ur="رَبِّ زِدْنِي عِلْمًا">Rabbi zidni ilma</p>
+    <p class="translation" data-en="Meaning: My Lord, increase me in knowledge. (Quran 20:114)" data-ur="ترجمہ: اے میرے رب! میرے علم میں اضافہ فرما۔ (سورۃ طٰہٰ 20:114)">Meaning: My Lord, increase me in knowledge. (Quran 20:114)</p>
+  </section>
+
+  <section class="feature resources" id="resources">
+    <h2 data-en="Trusted learning resources" data-ur="معتبر تعلیمی ذرائع">Trusted learning resources</h2>
+    <p data-en="Use reliable sources and check references when learning or sharing Islamic information." data-ur="اسلامی معلومات سیکھتے یا شیئر کرتے وقت معتبر ذرائع استعمال کریں اور حوالہ ضرور دیکھیں۔">Use reliable sources and check references when learning or sharing Islamic information.</p>
+    <ul>
+      <li><a href="https://quran.com/" target="_blank" rel="noopener">Quran.com</a> — <span data-en="Read and listen to the Quran." data-ur="قرآن پڑھیں اور سنیں۔">Read and listen to the Quran.</span></li>
+      <li><a href="https://sunnah.com/" target="_blank" rel="noopener">Sunnah.com</a> — <span data-en="Explore hadith collections and references." data-ur="احادیث کے مجموعے اور حوالہ جات دیکھیں۔">Explore hadith collections and references.</span></li>
+    </ul>
+    <p class="small" data-en="Please verify religious quotations, translations and hadith references with qualified teachers before publishing." data-ur="دینی اقوال، تراجم اور احادیث کے حوالے شائع کرنے سے پہلے مستند اہلِ علم سے تصدیق کر لیں۔">Please verify religious quotations, translations and hadith references with qualified teachers before publishing.</p>
+  </section>
+</main>
+<footer>
+  <p>☪ <strong>Deen Ki Roshni — دین کی روشنی</strong></p>
+  <p data-en="Sharing beneficial knowledge with kindness." data-ur="نرمی کے ساتھ فائدہ مند علم پھیلانا۔">Sharing beneficial knowledge with kindness.</p>
+  <p class="small">© <span id="year"></span> Deen Ki Roshni</p>
+</footer>
+<script>
+const btn=document.getElementById('langBtn');
+let language='en';
+btn.addEventListener('click',()=>{
+  language=language==='en'?'ur':'en';
+  document.documentElement.lang=language==='ur'?'ur':'en';
+  document.documentElement.dir=language==='ur'?'rtl':'ltr';
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    el.textContent=el.dataset[language];
+  });
+  btn.textContent=language==='en'?'اردو':'English';
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
